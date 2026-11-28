@@ -220,7 +220,7 @@ ideas = {
 			}
 		}
 
-		#For conservatives // now Classic Liberalism
+		#For conservatives // now Classical Liberalism
 		IP_mixed_market_economy = {
 
 			allowed_civil_war = { always = yes }
