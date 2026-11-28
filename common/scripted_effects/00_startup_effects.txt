@@ -130,35 +130,35 @@ setup_global_arrays = {
 	set_variable = { global.ip_policy_idea_groups^4 = 2 }
 	set_variable = { global.ip_policy_idea_tokens^4 = token:IP_economic_interventionism }
 	set_variable = { global.ip_policy_idea_groups^5 = 2 }
-	set_variable = { global.ip_policy_idea_tokens^5 = token:IP_naive_worldview }
+	set_variable = { global.ip_policy_idea_tokens^5 = token:IP_two_masters }
 	set_variable = { global.ip_policy_idea_groups^6 = 3 }
 	set_variable = { global.ip_policy_idea_tokens^6 = token:IP_welfare_state }
 	set_variable = { global.ip_policy_idea_groups^7 = 3 }
 	set_variable = { global.ip_policy_idea_tokens^7 = token:IP_economic_interventionism_green }
 	set_variable = { global.ip_policy_idea_groups^8 = 3 }
-	set_variable = { global.ip_policy_idea_tokens^8 = token:IP_naive_worldview }
+	set_variable = { global.ip_policy_idea_tokens^8 = token:IP_two_masters }
 	set_variable = { global.ip_policy_idea_groups^9 = 4 }
-	set_variable = { global.ip_policy_idea_tokens^9 = token:IP_good_old_days }
+	set_variable = { global.ip_policy_idea_tokens^9 = token:IP_mixed_market_economy }
 	set_variable = { global.ip_policy_idea_groups^10 = 4 }
-	set_variable = { global.ip_policy_idea_tokens^10 = token:IP_stable_society }
+	set_variable = { global.ip_policy_idea_tokens^10 = token:IP_conservative_society }
 	set_variable = { global.ip_policy_idea_groups^11 = 4 }
 	set_variable = { global.ip_policy_idea_tokens^11 = token:IP_patriotism }
 	set_variable = { global.ip_policy_idea_groups^12 = 4 }
-	set_variable = { global.ip_policy_idea_tokens^12 = token:IP_homefront_first }
+	set_variable = { global.ip_policy_idea_tokens^12 = token:IP_imperialist_ethos }
 	set_variable = { global.ip_policy_idea_groups^13 = 5 }
-	set_variable = { global.ip_policy_idea_tokens^13 = token:IP_good_old_days }
+	set_variable = { global.ip_policy_idea_tokens^13 = token:IP_mixed_market_economy }
 	set_variable = { global.ip_policy_idea_groups^14 = 5 }
-	set_variable = { global.ip_policy_idea_tokens^14 = token:IP_stable_society }
+	set_variable = { global.ip_policy_idea_tokens^14 = token:IP_conservative_society }
 	set_variable = { global.ip_policy_idea_groups^15 = 5 }
 	set_variable = { global.ip_policy_idea_tokens^15 = token:IP_patriotism_religious }
 	set_variable = { global.ip_policy_idea_groups^16 = 5 }
-	set_variable = { global.ip_policy_idea_tokens^16 = token:IP_homefront_first }
+	set_variable = { global.ip_policy_idea_tokens^16 = token:IP_imperialist_ethos }
 	set_variable = { global.ip_policy_idea_groups^17 = 6 }
 	set_variable = { global.ip_policy_idea_tokens^17 = token:IP_high_risk_investment }
 	set_variable = { global.ip_policy_idea_groups^18 = 6 }
-	set_variable = { global.ip_policy_idea_tokens^18 = token:IP_invisible_hand }
+	set_variable = { global.ip_policy_idea_tokens^18 = token:IP_deregulated_markets }
 	set_variable = { global.ip_policy_idea_groups^19 = 6 }
-	set_variable = { global.ip_policy_idea_tokens^19 = token:IP_business_friendly_environment }
+	set_variable = { global.ip_policy_idea_tokens^19 = token:IP_austerity_measures }
 	set_variable = { global.ip_policy_idea_groups^20 = 6 }
 	set_variable = { global.ip_policy_idea_tokens^20 = token:IP_anti_military }
 	set_variable = { global.ip_policy_idea_groups^21 = 7 }
