@@ -42,6 +42,9 @@ ideas = {
 		IP_besieged_state = {
 
 			allowed_civil_war = { always = yes }
+			on_add = {
+				SMUNS_enforce_besieged_state_military_spending = yes
+			}
 
 			cancel = {
 				NOT = { has_ip_communist_policy = yes }

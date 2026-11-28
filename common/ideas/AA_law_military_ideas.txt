@@ -19,6 +19,7 @@ ideas = {
 				update_protest_dirty_var = yes
 			}
 			available = {
+				NOT = { has_idea = IP_besieged_state }
 				military_law_parliament_change_allowed = yes
 				has_idea = no_military
 				if = {
@@ -84,6 +85,7 @@ ideas = {
 				update_protest_dirty_var = yes
 			}
 			available = {
+				NOT = { has_idea = IP_besieged_state }
 				military_law_parliament_change_allowed = yes
 				if = {
 					limit = {
@@ -144,6 +146,7 @@ ideas = {
 				log = "[GetDateText]: [Root.GetName]: add idea defence_02"
 			}
 			available = {
+				NOT = { has_idea = IP_besieged_state }
 				military_law_parliament_change_allowed = yes
 				if = {
 					limit = {
@@ -203,6 +206,7 @@ ideas = {
 				log = "[GetDateText]: [Root.GetName]: add idea defence_03"
 			}
 			available = {
+				NOT = { has_idea = IP_besieged_state }
 				military_law_parliament_change_allowed = yes
 				if = {
 					limit = {
@@ -264,6 +268,7 @@ ideas = {
 				log = "[GetDateText]: [Root.GetName]: add idea defence_04"
 			}
 			available = {
+				NOT = { has_idea = IP_besieged_state }
 				military_law_parliament_change_allowed = yes
 				if = {
 					limit = {

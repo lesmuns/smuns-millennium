@@ -1,0 +1,7 @@
+SMUNS_enforce_besieged_state_military_spending = {
+	if = { limit = { has_idea = defence_00 } increase_military_spending = yes }
+	if = { limit = { has_idea = defence_01 } increase_military_spending = yes }
+	if = { limit = { has_idea = defence_02 } increase_military_spending = yes }
+	if = { limit = { has_idea = defence_03 } increase_military_spending = yes }
+	if = { limit = { has_idea = defence_04 } increase_military_spending = yes }
+}
