@@ -154,7 +154,7 @@ setup_global_arrays = {
 	set_variable = { global.ip_policy_idea_groups^16 = 5 }
 	set_variable = { global.ip_policy_idea_tokens^16 = token:IP_imperialist_ethos }
 	set_variable = { global.ip_policy_idea_groups^17 = 6 }
-	set_variable = { global.ip_policy_idea_tokens^17 = token:IP_high_risk_investment }
+	set_variable = { global.ip_policy_idea_tokens^17 = token:IP_free_market_economy }
 	set_variable = { global.ip_policy_idea_groups^18 = 6 }
 	set_variable = { global.ip_policy_idea_tokens^18 = token:IP_deregulated_markets }
 	set_variable = { global.ip_policy_idea_groups^19 = 6 }
