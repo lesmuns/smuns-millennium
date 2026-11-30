@@ -32,7 +32,7 @@ ideas = {
 			}
 
 			modifier = {
-				production_speed_buildings_factor = 0.60
+				production_speed_buildings_factor = 0.40
 				production_factory_max_efficiency_factor = 0.30
 				local_resources_factor = 0.15
 				consumer_goods_factor = 0.5
