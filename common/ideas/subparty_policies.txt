@@ -327,6 +327,7 @@ ideas = {
 			modifier = {
 				production_speed_buildings_factor = -0.3
 				production_speed_offices_factor = 0.45
+				production_speed_industrial_complex_factor = -0.25
 				resource_export_multiplier_modifier = 0.8
 				consumer_goods_factor = -0.6
 				
