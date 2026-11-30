@@ -29,6 +29,8 @@ subparty_policies_category = {
 			production_speed_naval_base_factor = 0.30
 			production_speed_rail_way_factor = 0.30
 			production_speed_synthetic_refinery_factor = 0.30
+
+			agricolture_productivity_modifier = 0.3
 		}
 
 		complete_effect = {
@@ -74,6 +76,8 @@ subparty_policies_category = {
 			production_speed_industrial_complex_factor = 0.5
 			production_speed_naval_base_factor = 0.30
 			production_speed_rail_way_factor = 0.30
+
+			civilian_factories_productivity = 0.25
 		}
 
 		complete_effect = {
@@ -121,6 +125,7 @@ subparty_policies_category = {
 			production_speed_air_base_factor = 0.30
 			production_speed_offices_factor = 0.5
 			production_speed_naval_base_factor = 0.30
+			offices_productivity  = 0.25
 		}
 
 		complete_effect = {
@@ -169,6 +174,8 @@ subparty_policies_category = {
 			production_speed_rail_way_factor = 0.5
 			production_speed_energy_infrastructure_factor = 0.5
 			production_speed_industrial_infrastructure_factor = 0.5
+
+			country_productivity_growth_modifier = 0.15
 		}
 
 		complete_effect = {
@@ -222,6 +229,11 @@ subparty_policies_category = {
 			production_speed_stronghold_network_factor = 0.5
 			production_speed_supply_node_factor = 0.30
 			production_speed_rail_way_factor = 0.30
+
+			infantry_weapons_research = 0.25
+			armor_research = 0.25
+			artillery_research = 0.25
+			industrial_capacity_factory = 0.20
 		}
 
 		complete_effect = {
@@ -275,6 +287,9 @@ subparty_policies_category = {
 			production_speed_dockyard_factor = 0.5
 			production_speed_naval_base_factor = 0.5
 			production_speed_coastal_bunker_factor = 0.5
+
+			naval_equipment_research = 0.40
+			industrial_capacity_dockyard = 0.3
 		}
 
 		complete_effect = {
@@ -322,6 +337,8 @@ subparty_policies_category = {
 			production_speed_land_facility_factor = 0.5
 			production_speed_air_facility_factor = 0.5
 			production_speed_nuclear_facility_factor = 0.5
+			research_speed_factor = 0.25
+			special_project_speed_factor = 0.20
 		}
 
 		complete_effect = {
@@ -362,6 +379,8 @@ subparty_policies_category = {
 			production_speed_renewable_energy_infra_factor = 0.5
 			production_speed_energy_infrastructure_factor = 0.5
 			production_speed_industrial_infrastructure_factor = 0.5
+
+			energy_gain_multiplier = 0.25
 		}
 
 		complete_effect = {
