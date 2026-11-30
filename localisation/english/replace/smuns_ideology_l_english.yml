@@ -15,6 +15,9 @@
  IP_centralized_power: "Centralized Power"
  IP_security_apparatus: "Repressive State"
  IP_yes_men_army: "Regime Guard"
+ IP_feudal_economy: "Feudal Economy"
+ IP_crown_estate: "Absolute Authority"
+ IP_for_king_and_queen: "Royal Army"
 
  generic_initiate_primary_sector_5_year_plan: "Initiate Primary Sector Focused Yearly Plan"
  generic_initiate_primary_sector_5_year_plan_desc: "The primary sector covers agriculture and resource extraction, supplying food and raw materials to our population and industry. Increasing output here requires matching investment in the transport infrastructure that moves these goods to market."
