@@ -320,6 +320,12 @@ ideas = {
 		IP_free_market_economy = {
 
 			allowed_civil_war = { always = yes }
+			on_add = {
+				if = {
+					limit = { NOT = { has_idea = globalized_trade_economy } }
+					set_exports_to_max = yes
+				}
+			}
 
 			cancel = {
 				NOT = { has_ip_liberal_policy = yes }

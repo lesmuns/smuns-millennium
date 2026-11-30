@@ -300,6 +300,7 @@ ideas = {
 			removal_cost = -1
 			level = 1
 			available = {
+				NOT = { has_idea = IP_free_market_economy }
 				OR = {
 					has_elections = no
 					NOT = { has_idea = rentier_state }
@@ -397,6 +398,7 @@ ideas = {
 			removal_cost = -1
 			level = 2
 			available = {
+				NOT = { has_idea = IP_free_market_economy }
 				NOT = { has_idea = rentier_state }
 				if = {
 					limit = {
@@ -471,6 +473,7 @@ ideas = {
 			removal_cost = -1
 			level = 3
 			available = {
+				NOT = { has_idea = IP_free_market_economy }
 				NOT = { has_idea = rentier_state }
 				if = {
 					limit = {
@@ -544,6 +547,7 @@ ideas = {
 			removal_cost = -1
 			level = 4
 			available = {
+				NOT = { has_idea = IP_free_market_economy }
 				if = {
 					limit = {
 						OR = {
@@ -612,6 +616,7 @@ ideas = {
 			removal_cost = -1
 			level = 5
 			available = {
+				NOT = { has_idea = IP_free_market_economy }
 				if = {
 					limit = {
 						has_idea = globalized_trade_economy
