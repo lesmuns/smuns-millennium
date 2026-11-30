@@ -361,7 +361,7 @@ ideas = {
 
 			modifier = {
 				economic_cycles_cost_factor = 1.0
-				corruption_cost_factor = 1.0
+				corruption_cost_factor = 0.6
 				country_productivity_growth_modifier = -0.1
 				corporate_tax_income_multiplier_modifier = -0.10
 			}
