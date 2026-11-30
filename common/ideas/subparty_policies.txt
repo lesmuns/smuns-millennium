@@ -686,6 +686,12 @@ ideas = {
 				justify_war_goal_time = -0.95
 				generate_wargoal_tension = -1.0
 				corruption_cost_factor = -0.9
+				expected_education_modifier = -5
+				expected_healthcare_modifier = -5
+				expected_welfare_modifier = -5
+				expected_police_modifier = -5
+				expected_adm_modifier = -5
+				expected_mil_modifier = -5
 			}
 		}
 		IP_feudal_economy = {
