@@ -338,7 +338,6 @@ ideas = {
 				resource_export_multiplier_modifier = 0.8
 				consumer_goods_factor = -0.6
 				
-				trade_laws_cost_factor = 1.0
 				trade_opinion_factor = 0.8
 
 				foreign_influence_modifier = -0.1
