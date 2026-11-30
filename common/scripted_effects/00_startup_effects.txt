@@ -159,16 +159,16 @@ setup_global_arrays = {
 	set_variable = { global.ip_policy_idea_tokens^18 = token:IP_deregulated_markets }
 	set_variable = { global.ip_policy_idea_groups^19 = 6 }
 	set_variable = { global.ip_policy_idea_tokens^19 = token:IP_austerity_measures }
-	set_variable = { global.ip_policy_idea_groups^20 = 6 }
-	set_variable = { global.ip_policy_idea_tokens^20 = token:IP_anti_military }
+	set_variable = { global.ip_policy_idea_groups^20 = 9 }
+	set_variable = { global.ip_policy_idea_tokens^20 = token:IP_security_apparatus }
 	set_variable = { global.ip_policy_idea_groups^21 = 7 }
-	set_variable = { global.ip_policy_idea_tokens^21 = token:IP_emergency_powers }
+	set_variable = { global.ip_policy_idea_tokens^21 = token:IP_centralized_power }
 	set_variable = { global.ip_policy_idea_groups^22 = 7 }
 	set_variable = { global.ip_policy_idea_tokens^22 = token:IP_yes_men_army }
 	set_variable = { global.ip_policy_idea_groups^23 = 8 }
-	set_variable = { global.ip_policy_idea_tokens^23 = token:IP_good_connections }
+	set_variable = { global.ip_policy_idea_tokens^23 = token:IP_patronage_economy }
 	set_variable = { global.ip_policy_idea_groups^24 = 8 }
-	set_variable = { global.ip_policy_idea_tokens^24 = token:IP_emergency_powers }
+	set_variable = { global.ip_policy_idea_tokens^24 = token:IP_centralized_power }
 	set_variable = { global.ip_policy_idea_groups^25 = 8 }
 	set_variable = { global.ip_policy_idea_tokens^25 = token:IP_yes_men_army }
 	set_variable = { global.ip_policy_idea_groups^26 = 9 }
@@ -197,6 +197,8 @@ setup_global_arrays = {
 	set_variable = { global.ip_policy_idea_tokens^37 = token:IP_nationalist_liberation_movements }
 	set_variable = { global.ip_policy_idea_groups^38 = 12 }
 	set_variable = { global.ip_policy_idea_tokens^38 = token:IP_international_pariah }
+	set_variable = { global.ip_policy_idea_groups^39 = 9 }
+	set_variable = { global.ip_policy_idea_tokens^39 = token:IP_domination_economy }
 
 	# Economic cycle drift ideas: cycle ID * 5 + outlook ID
 	resize_array = { array = global.economic_cycle_drift_tokens value = 0 size = 25 }
