@@ -41,7 +41,7 @@ ideas = {
 				trade_laws_cost_factor = 1.0
 
 				interest_rate_multiplier_modifier = -3
-				inflation_cost_multiplier_modifier = 0.8
+				inflation_cost_multiplier_modifier = -0.2
 
 				internal_investments_pp_cost_modifier = -0.9
 				internal_investments_money_cost_modifier = -0.5
@@ -105,7 +105,7 @@ ideas = {
 
 			modifier = {
 				production_speed_buildings_factor = 0.2
-				consumer_goods_factor = 0.12
+				consumer_goods_factor = 0.15
 
 				internal_investments_pp_cost_modifier = -0.25
 				internal_investments_money_cost_modifier = -0.25
@@ -248,7 +248,7 @@ ideas = {
 				
 				inflation_gain_multiplier_modifier = -0.15
 				interest_rate_multiplier_modifier = 1
-				corruption_cost_factor = 0.75
+				corruption_cost_factor = 0.5
 			}
 		}
 		IP_conservative_society = {
