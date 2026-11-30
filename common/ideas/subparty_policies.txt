@@ -512,7 +512,7 @@ ideas = {
 				country_productivity_growth_modifier = -0.4
 				stability_weekly = -0.006
 
-				corporate_tax_income_multiplier_modifier = -0.15
+				corporate_tax_income_multiplier_modifier = 0.65
 				production_factory_max_efficiency_factor = -0.10
 
 				interest_rate_multiplier_modifier = 3.0
@@ -522,7 +522,7 @@ ideas = {
 				receiving_investment_cost_modifier = 1.0
 				receiving_investment_duration_modifier = 0.1
 
-				corruption_cost_factor = 0.85
+				corruption_cost_factor = 0.66
 			}
 		}
 		IP_domination_economy = { # Fascists only
@@ -552,7 +552,7 @@ ideas = {
 				receiving_investment_cost_modifier = 1.0
 				receiving_investment_duration_modifier = 0.1
 
-				corruption_cost_factor = 0.5
+				corruption_cost_factor = 0.66
 			}
 		}
 		IP_centralized_power = {
@@ -565,7 +565,6 @@ ideas = {
 
 			modifier = {
 				political_power_factor = 0.1
-				bureaucracy_cost_multiplier_modifier = -0.20
 				justify_war_goal_time = -0.5
 				generate_wargoal_tension = -1.0
 				max_command_power = 50
