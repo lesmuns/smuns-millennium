@@ -180,7 +180,7 @@ setup_global_arrays = {
 	set_variable = { global.ip_policy_idea_groups^29 = 10 }
 	set_variable = { global.ip_policy_idea_tokens^29 = token:IP_crown_estate }
 	set_variable = { global.ip_policy_idea_groups^30 = 10 }
-	set_variable = { global.ip_policy_idea_tokens^30 = token:IP_outdated_ideals }
+	set_variable = { global.ip_policy_idea_tokens^30 = token:IP_feudal_economy }
 	set_variable = { global.ip_policy_idea_groups^31 = 11 }
 	set_variable = { global.ip_policy_idea_tokens^31 = token:IP_religious_law_emerging }
 	set_variable = { global.ip_policy_idea_groups^32 = 11 }
