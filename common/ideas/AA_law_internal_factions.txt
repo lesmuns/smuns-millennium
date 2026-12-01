@@ -792,6 +792,42 @@ ideas = {
 			cancel_if_invalid = no
 		}
 
+		# Brazilian Financial Market
+		financial_market = {
+			cost = 1500
+			removal_cost = -1
+			picture = international_bankers
+			allowed = { original_tag = BRA }
+			allowed_civil_war = { always = yes }
+
+			available = {
+				original_tag = BRA
+				internal_faction_swap_allowed = yes
+			}
+
+			modifier = {
+				if_financial_market_minimum_opinion = 0
+			}
+
+			on_add = {
+				custom_effect_tooltip = financial_market_opinion_tt
+
+				hidden_effect = {
+					if_no_longer_has_faction_clear_previous = yes
+					set_variable = { financial_market_opinion = 60 }
+					set_variable = { financial_market_opinion_min = { value = 50 add = modifier@if_financial_market_minimum_opinion clamp = { min = 0 max = 100 } } }
+					initialize_internal_faction_dynamic_modifiers = yes
+				}
+			}
+
+			on_remove = {
+				if = { limit = { has_dynamic_modifier = { modifier = financial_market_dynamic_modifier } } remove_dynamic_modifier = { modifier = financial_market_dynamic_modifier } }
+			}
+
+			ai_will_do = { factor = 0 }
+			cancel_if_invalid = no
+		}
+
 		saudi_royal_family = {
 			cost = 1500
 

@@ -49,6 +49,26 @@ if_international_bankers_maximum_opinion = {
 	category = country
 }
 
+# Financial Market
+if_financial_market_monthly_opinion = {
+	color_type = good
+	value_type = number
+	precision = 2
+	category = country
+}
+if_financial_market_minimum_opinion = {
+	color_type = good
+	value_type = number
+	precision = 2
+	category = country
+}
+if_financial_market_maximum_opinion = {
+	color_type = good
+	value_type = number
+	precision = 2
+	category = country
+}
+
 # Oligarchs
 if_oligarchs_monthly_opinion = {
 	color_type = good

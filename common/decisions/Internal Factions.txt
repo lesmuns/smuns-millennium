@@ -276,6 +276,7 @@ decision_category_internal_factions = {
 		visible = {
 			OR = {
 				has_idea = international_bankers
+				has_idea = financial_market
 				has_landowners_or_agronegocio = yes
 				has_idea = oligarchs
 			}
@@ -292,6 +293,7 @@ decision_category_internal_factions = {
 			change_agronegocio_opinion = yes
 			change_oligarchs_opinion = yes
 			change_international_bankers_opinion = yes
+			change_financial_market_opinion = yes
 		}
 
 		modifier = {
@@ -306,6 +308,10 @@ decision_category_internal_factions = {
 					AND = {
 						has_idea = international_bankers
 						check_variable = { international_bankers_opinion < 50 }
+					}
+					AND = {
+						has_idea = financial_market
+						check_variable = { financial_market_opinion < 50 }
 					}
 					AND = {
 						has_landowners_or_agronegocio = yes
@@ -1144,7 +1150,7 @@ decision_category_internal_factions = {
 	issue_government_bonds_decision = {
 		icon = GFX_decision_bancru_ask_button
 		visible = {
-			has_idea = international_bankers
+			OR = { has_idea = international_bankers has_idea = financial_market }
 		}
 
 		days_remove = 120
@@ -1163,13 +1169,17 @@ decision_category_internal_factions = {
 			modify_treasury_effect = yes
 			set_temp_variable = { temp_opinion = 5 }
 			change_international_bankers_opinion = yes
+			change_financial_market_opinion = yes
 		}
 
 		ai_will_do = {
 			base = 1
 			modifier = {
 				factor = 2
-				check_variable = { international_bankers_opinion < 50 }
+				OR = {
+					AND = { has_idea = international_bankers check_variable = { international_bankers_opinion < 50 } }
+					AND = { has_idea = financial_market check_variable = { financial_market_opinion < 50 } }
+				}
 			}
 			modifier = { factor = 2 ai_has_deficit = yes }
 			modifier = {
@@ -1182,7 +1192,7 @@ decision_category_internal_factions = {
 	attract_foreign_investment_decision = {
 		icon = GFX_decisions_tax_down_button
 		visible = {
-			has_idea = international_bankers
+			OR = { has_idea = international_bankers has_idea = financial_market }
 		}
 
 		days_remove = 90
@@ -1199,13 +1209,17 @@ decision_category_internal_factions = {
 			log = "[GetDateText]: [Root.GetName]: decision remove attract_foreign_investment_decision"
 			set_temp_variable = { temp_opinion = 10 }
 			change_international_bankers_opinion = yes
+			change_financial_market_opinion = yes
 		}
 
 		ai_will_do = {
 			base = 1
 			modifier = {
 				factor = 2
-				check_variable = { international_bankers_opinion < 50 }
+				OR = {
+					AND = { has_idea = international_bankers check_variable = { international_bankers_opinion < 50 } }
+					AND = { has_idea = financial_market check_variable = { financial_market_opinion < 50 } }
+				}
 			}
 		}
 	}

@@ -1,5 +1,4 @@
-﻿
-l_english:
+﻿l_english:
  agronegocio: "Agronegócio"
  agronegocio_desc: "Brazil's powerful agricultural sector seeks influence over national policy and the resources it needs to expand production."
  agronegocio_dynamic_modifier: "£pol_idea $agronegocio$"
@@ -8,7 +7,18 @@ l_english:
  negative_agronegocio_tt: "§R[?THIS.agronegocio_opinion|2]§!"
  neutral_agronegocio_tt: "§Y[?THIS.agronegocio_opinion|2]§!"
  display_agronegocio_opinion: "Opinion of §Y$agronegocio$§! changes by [?temp_opinion_change|+0] (Current: [agronegocio_opinion_display])\n"
-
  if_agronegocio_monthly_opinion: "Opinion of $agronegocio$ per Month"
  if_agronegocio_minimum_opinion: "Minimum Opinion of $agronegocio$"
  if_agronegocio_maximum_opinion: "Maximum Opinion of $agronegocio$"
+ 
+ financial_market: "The Financial Market"
+ financial_market_desc: "Brazil's financial sector seeks influence over investment, taxation, and national economic policy."
+ financial_market_dynamic_modifier: "£pol_idea $financial_market$"
+ financial_market_opinion_tt: "$md_internal_faction_effects_header$The faction's opinion slowly declines by [?global.monthly_internal_faction_tick_rate|Y] each month when above §Y[?THIS.financial_market_opinion_min]§! opinion.\n\nOpinion of §Y$financial_market$§!: [financial_market_opinion_display]\n\n§YEffects from opinion:§!\n$modifier_production_speed_offices_factor$: [?THIS.MFIN_offices_construction_speed_var|+%]\n$modifier_production_speed_infrastructure_factor$: [?THIS.MFIN_infrastructure_construction_speed_var|+%]\n$corporate_tax_income_multiplier_modifier$: [?THIS.MFIN_corporate_tax_income_var|+%]\n$receiving_investment_cost_modifier$: [?THIS.MFIN_receiving_investment_cost_var|+%]\n$interest_rate_multiplier_modifier$: [?THIS.MFIN_interest_rate_var|+%]\n$inflation_gain_multiplier_modifier$: [?THIS.MFIN_inflation_gain_mult_var|+%]\n$foreign_influence_defense_modifier$: [?THIS.MFIN_foreign_influence_defense_var|+%]\n"
+ positive_financial_market_tt: "§G[?THIS.financial_market_opinion|2]§!"
+ negative_financial_market_tt: "§R[?THIS.financial_market_opinion|2]§!"
+ neutral_financial_market_tt: "§Y[?THIS.financial_market_opinion|2]§!"
+ display_financial_market_opinion: "Opinion of §Y$financial_market$§! changes by [?temp_opinion_change|+0] (Current: [financial_market_opinion_display])\n"
+ if_financial_market_monthly_opinion: "Opinion of $financial_market$ per Month"
+ if_financial_market_minimum_opinion: "Minimum Opinion of $financial_market$"
+ if_financial_market_maximum_opinion: "Maximum Opinion of $financial_market$"

@@ -151,6 +151,7 @@ country_event = {
 		set_temp_variable = { temp_opinion = -5 }
 		change_small_medium_business_owners_opinion = yes
 		change_international_bankers_opinion = yes
+		change_financial_market_opinion = yes
 		if = {
 			limit = {
 				has_economically_liberal_government = yes
@@ -174,6 +175,7 @@ country_event = {
 		change_small_medium_business_owners_opinion = yes
 		set_temp_variable = { temp_opinion = -5 }
 		change_international_bankers_opinion = yes
+		change_financial_market_opinion = yes
 		if = {
 			limit = {
 				has_economically_liberal_government = yes
@@ -299,7 +301,7 @@ country_event = {
 		name = internal_factions_events.3.o3
 		log = "[GetDateText]: [This.GetName]: internal_factions_events.3.o3 executed"	#Make an arrangement with bankers
 		trigger = {
-			has_idea = international_bankers
+			has_financial_market_or_international_bankers = yes
 		}
 		ai_chance = {
 			base = 1
@@ -310,6 +312,7 @@ country_event = {
 		change_small_medium_business_owners_opinion = yes
 		set_temp_variable = { temp_opinion = -5 }
 		change_international_bankers_opinion = yes
+		change_financial_market_opinion = yes
 	}
 
 }
@@ -326,7 +329,7 @@ country_event = {
 	trigger = {
 		OR = {
 			has_idea = small_medium_business_owners
-			has_idea = international_bankers
+			has_financial_market_or_international_bankers = yes
 		}
 	}
 
@@ -342,6 +345,7 @@ country_event = {
 		change_small_medium_business_owners_opinion = yes
 		set_temp_variable = { temp_opinion = -5 }
 		change_international_bankers_opinion = yes
+		change_financial_market_opinion = yes
 		if = {
 			limit = {
 				has_economically_liberal_government = yes
@@ -360,6 +364,7 @@ country_event = {
 		change_small_medium_business_owners_opinion = yes
 		set_temp_variable = { temp_opinion = 5 }
 		change_international_bankers_opinion = yes
+		change_financial_market_opinion = yes
 		if = {
 			limit = {
 				OR = {
@@ -695,7 +700,7 @@ country_event = {
 			has_idea = the_donju
 			has_idea = chaebols
 			has_idea = small_medium_business_owners
-			has_idea = international_bankers
+			has_financial_market_or_international_bankers = yes
 			has_idea = wall_street
 		}
 		check_variable = { small_medium_business_owners_opinion > 60 }
@@ -903,7 +908,7 @@ country_event = {
 			has_idea = industrial_conglomerates
 			has_idea = the_donju
 			has_idea = small_medium_business_owners
-			has_idea = international_bankers
+			has_financial_market_or_international_bankers = yes
 			has_idea = wall_street
 			has_idea = chaebols
 		}
@@ -924,6 +929,7 @@ country_event = {
 		change_small_medium_business_owners_opinion = yes
 		change_industrial_conglomerates_opinion = yes
 		change_international_bankers_opinion = yes
+		change_financial_market_opinion = yes
 		change_the_donju_opinion = yes
 		change_wall_street_opinion = yes
 		change_chaebols_opinion = yes
@@ -938,6 +944,7 @@ country_event = {
 		change_small_medium_business_owners_opinion = yes
 		change_industrial_conglomerates_opinion = yes
 		change_international_bankers_opinion = yes
+		change_financial_market_opinion = yes
 		change_the_donju_opinion = yes
 		change_wall_street_opinion = yes
 		change_chaebols_opinion = yes
@@ -959,7 +966,7 @@ country_event = {
 			has_idea = industrial_conglomerates
 			has_idea = the_donju
 			has_idea = small_medium_business_owners
-			has_idea = international_bankers
+			has_financial_market_or_international_bankers = yes
 			has_idea = wall_street
 			has_idea = chaebols
 		}
@@ -973,6 +980,7 @@ country_event = {
 		change_small_medium_business_owners_opinion = yes
 		change_industrial_conglomerates_opinion = yes
 		change_international_bankers_opinion = yes
+		change_financial_market_opinion = yes
 		change_the_donju_opinion = yes
 		change_chaebols_opinion = yes
 		set_temp_variable = { temp_opinion = -10 }
@@ -992,6 +1000,7 @@ country_event = {
 		change_small_medium_business_owners_opinion = yes
 		change_industrial_conglomerates_opinion = yes
 		change_international_bankers_opinion = yes
+		change_financial_market_opinion = yes
 		change_the_donju_opinion = yes
 		change_chaebols_opinion = yes
 		set_temp_variable = { temp_opinion = 5 }
@@ -1012,6 +1021,7 @@ country_event = {
 		change_small_medium_business_owners_opinion = yes
 		change_industrial_conglomerates_opinion = yes
 		change_international_bankers_opinion = yes
+		change_financial_market_opinion = yes
 		change_the_donju_opinion = yes
 		change_chaebols_opinion = yes
 
@@ -1141,7 +1151,7 @@ country_event = {
 			has_idea = the_donju
 			has_idea = chaebols
 			has_idea = small_medium_business_owners
-			has_idea = international_bankers
+			has_financial_market_or_international_bankers = yes
 			has_idea = wall_street
 		}
 	}
@@ -1156,6 +1166,7 @@ country_event = {
 		change_small_medium_business_owners_opinion = yes
 		change_industrial_conglomerates_opinion = yes
 		change_international_bankers_opinion = yes
+		change_financial_market_opinion = yes
 		change_the_donju_opinion = yes
 		change_wall_street_opinion = yes
 		change_chaebols_opinion = yes
@@ -1174,6 +1185,7 @@ country_event = {
 		change_small_medium_business_owners_opinion = yes
 		change_industrial_conglomerates_opinion = yes
 		change_international_bankers_opinion = yes
+		change_financial_market_opinion = yes
 		change_the_donju_opinion = yes
 		change_wall_street_opinion = yes
 		change_chaebols_opinion = yes
@@ -1197,6 +1209,7 @@ country_event = {
 		change_small_medium_business_owners_opinion = yes
 		change_industrial_conglomerates_opinion = yes
 		change_international_bankers_opinion = yes
+		change_financial_market_opinion = yes
 		change_the_donju_opinion = yes
 		change_wall_street_opinion = yes
 		change_chaebols_opinion = yes
@@ -1220,6 +1233,7 @@ country_event = {
 		change_small_medium_business_owners_opinion = yes
 		change_industrial_conglomerates_opinion = yes
 		change_international_bankers_opinion = yes
+		change_financial_market_opinion = yes
 		change_the_donju_opinion = yes
 		change_wall_street_opinion = yes
 		change_chaebols_opinion = yes
@@ -2544,6 +2558,10 @@ country_event = {
 				has_idea = international_bankers
 			}
 			AND = {
+				check_variable = { financial_market_opinion > 74 }
+				has_idea = financial_market
+			}
+			AND = {
 				check_variable = { wall_street_opinion > 74 }
 				has_idea = wall_street
 			}
@@ -2652,6 +2670,7 @@ country_event = {
 		change_agronegocio_opinion = yes
 		set_temp_variable = { temp_opinion = -10 }
 		change_international_bankers_opinion = yes
+		change_financial_market_opinion = yes
 		change_wall_street_opinion = yes
 
 		set_country_flag = { flag = recent_agricultural_industry_office_conversion value = 1 days = 365 }

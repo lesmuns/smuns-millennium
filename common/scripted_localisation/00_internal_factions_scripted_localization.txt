@@ -260,6 +260,19 @@ defined_text = {
 }
 
 defined_text = {
+	name = financial_market_opinion_display
+	text = { trigger = { check_variable = { financial_market_opinion > 50 } }
+		localization_key = positive_financial_market_tt
+	}
+	text = { trigger = { check_variable = { financial_market_opinion < 50 } }
+		localization_key = negative_financial_market_tt
+	}
+	text = {
+		localization_key = neutral_financial_market_tt
+	}
+}
+
+defined_text = {
 	name = SARF_opinion_display
 	text = { trigger = { check_variable = { saudi_royal_family_opinion > 50 } }
 		localization_key = positive_sarf_tt

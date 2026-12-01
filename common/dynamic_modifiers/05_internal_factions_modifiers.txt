@@ -203,6 +203,16 @@ agronegocio_dynamic_modifier = {
 	interest_rate_multiplier_modifier = AGR_interest_rate_multiplier_modifier_var
 }
 
+financial_market_dynamic_modifier = {
+	production_speed_offices_factor = MFIN_offices_construction_speed_var
+	production_speed_infrastructure_factor = MFIN_infrastructure_construction_speed_var
+	corporate_tax_income_multiplier_modifier = MFIN_corporate_tax_income_var
+	receiving_investment_cost_modifier = MFIN_receiving_investment_cost_var
+	interest_rate_multiplier_modifier = MFIN_interest_rate_var
+	inflation_gain_multiplier_modifier = MFIN_inflation_gain_mult_var
+	foreign_influence_defense_modifier = MFIN_foreign_influence_defense_var
+}
+
 saudi_royal_family_dynamic_modifier = {
 
 	political_power_factor = SARF_political_power_factor_var #20% Max

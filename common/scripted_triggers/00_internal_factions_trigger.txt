@@ -8,6 +8,7 @@ has_economic_internal_faction = {
 		OR = {
 			has_idea = small_medium_business_owners
 			has_idea = international_bankers
+			has_idea = financial_market
 			has_idea = fossil_fuel_industry
 			has_idea = industrial_conglomerates
 			has_idea = oligarchs
@@ -82,6 +83,39 @@ hostile_international_bankers = {
 non_indifferent_international_bankers = {
 	check_variable = { international_bankers_opinion > 61 }
 	check_variable = { international_bankers_opinion < 39 }
+}
+
+# Financial Market
+enthusiastic_financial_market = {
+	check_variable = { financial_market_opinion > 79 }
+}
+positive_financial_market = {
+	check_variable = { financial_market_opinion < 80 }
+	check_variable = { financial_market_opinion > 59 }
+}
+indifferent_financial_market = {
+	check_variable = { financial_market_opinion < 61 }
+	check_variable = { financial_market_opinion > 39 }
+}
+negative_financial_market = {
+	check_variable = { financial_market_opinion < 40 }
+	check_variable = { financial_market_opinion > 19 }
+}
+hostile_financial_market = {
+	check_variable = { financial_market_opinion < 20 }
+}
+non_indifferent_financial_market = {
+	OR = {
+		check_variable = { financial_market_opinion > 61 }
+		check_variable = { financial_market_opinion < 39 }
+	}
+}
+
+has_financial_market_or_international_bankers = {
+	OR = {
+		has_idea = financial_market
+		has_idea = international_bankers
+	}
 }
 
 # Oligarchs
