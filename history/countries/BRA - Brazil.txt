@@ -729,7 +729,7 @@ capital = 885
 		corruption_level_07
 		agronegocio
 		financial_market
-		clergy
+		the_clergy
 
 		bureau_03
 		defence_01
