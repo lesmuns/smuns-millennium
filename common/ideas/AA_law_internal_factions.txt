@@ -759,6 +759,7 @@ ideas = {
 		# Brazilian faction
 		agronegocio = {
 			cost = 1500
+			removal_cost = -1
 			picture = small_medium_business_owners
 			allowed = { original_tag = BRA }
 			allowed_civil_war = { always = yes }
