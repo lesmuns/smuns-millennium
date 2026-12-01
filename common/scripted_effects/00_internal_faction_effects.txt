@@ -1029,7 +1029,7 @@ apply_the_donju_dynamic_effect_DYNMOD = {
 apply_agronegocio_dynamic_effect_DYNMOD = {
 	set_variable = { AGR_consumer_goods_factor_var = { value = agronegocio_opinion multiply = -0.01 add = 0.5 } }
 	set_variable = { AGR_production_speed_agriculture_district_factor_var = { value = agronegocio_opinion multiply = 0.01 add = 0.2 } }
-	set_variable = { AGR_production_speed_industrial_complex_factor_var = { value = agronegocio_opinion multiply = 0.005 subtract = 0.8 } }
+	set_variable = { AGR_production_speed_industrial_complex_factor_var = { value = agronegocio_opinion multiply = -0.005 subtract = 0.3 } }
 	set_variable = { AGR_monthly_population_var = { value = agronegocio_opinion multiply = 0.0045 subtract = 0.15 } }
 	set_variable = { AGR_corporate_tax_income_multiplier_modifier_var = { value = agronegocio_opinion multiply = 0.014 subtract = 0.9 } }
 	set_variable = { AGR_interest_rate_multiplier_modifier_var = { value = agronegocio_opinion multiply = -0.0005 add = 0.08 } }
