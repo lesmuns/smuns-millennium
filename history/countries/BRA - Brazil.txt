@@ -736,7 +736,7 @@ capital = 885
 		police_02
 		edu_03
 		health_02
-		social_03
+		social_02
 
 		export_economy
 		volunteer_army
