@@ -756,10 +756,10 @@ ideas = {
 			cancel_if_invalid = no
 		}
 
-		# Brazilian version of Landowners
+		# Brazilian faction
 		agronegocio = {
 			cost = 1500
-			picture = landowners
+			picture = small_medium_business_owners
 			allowed = { original_tag = BRA }
 			allowed_civil_war = { always = yes }
 
