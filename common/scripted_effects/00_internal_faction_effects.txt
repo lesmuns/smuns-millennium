@@ -1077,7 +1077,7 @@ apply_agronegocio_dynamic_effect_DYNMOD = {
 	set_variable = { AGR_production_speed_industrial_complex_factor_var = { value = agronegocio_opinion multiply = -0.006 subtract = 0.2 } }
 	set_variable = { AGR_monthly_population_var = { value = agronegocio_opinion multiply = 0.0045 subtract = 0.15 } }
 	set_variable = { AGR_corporate_tax_income_multiplier_modifier_var = { value = agronegocio_opinion multiply = 0.014 subtract = 0.9 } }
-	set_variable = { AGR_interest_rate_multiplier_modifier_var = { value = agronegocio_opinion multiply = -0.0005 add = 0.08 } }
+	set_variable = { AGR_interest_rate_multiplier_modifier_var = { value = agronegocio_opinion multiply = -0.05 add = 8 } }
 }
 
 apply_saudi_royal_family_dynamic_effect_DYNMOD = {
