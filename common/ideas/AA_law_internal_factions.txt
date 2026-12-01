@@ -61,7 +61,6 @@ ideas = {
 			allowed = {
 				NOT = {
 					original_tag = USA
-					original_tag = BRA
 				}
 			}
 			cost = 1500
@@ -442,11 +441,6 @@ ideas = {
 
 			available = {
 				internal_faction_swap_allowed = yes
-				NOT = {
-					OR = {
-						original_tag = BRA
-					}
-				}
 			}
 
 			modifier = {
