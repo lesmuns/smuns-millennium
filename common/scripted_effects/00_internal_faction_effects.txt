@@ -922,7 +922,7 @@ apply_financial_market_dynamic_effect_DYNMOD = {
 	set_variable = { MFIN_infrastructure_construction_speed_var = { value = financial_market_opinion multiply = -0.005 subtract = 0.1 } }
 	set_variable = { MFIN_corporate_tax_income_var = { value = financial_market_opinion multiply = 0.006 subtract = 0.3 } }
 	set_variable = { MFIN_receiving_investment_cost_var = { value = financial_market_opinion multiply = -0.01 add = 0.5 } }
-	set_variable = { MFIN_interest_rate_var = { value = financial_market_opinion multiply = -0.0005 add = 0.1 } }
+	set_variable = { MFIN_interest_rate_var = { value = financial_market_opinion multiply = -0.05 add = 10 } }
 	set_variable = { MFIN_inflation_gain_mult_var = { value = financial_market_opinion multiply = -0.006 add = 0.25 } }
 	set_variable = { MFIN_foreign_influence_defense_var = { value = financial_market_opinion multiply = -0.003 subtract = 0.1 } }
 }
