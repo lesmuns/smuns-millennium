@@ -728,8 +728,8 @@ capital = 885
 		recession
 		corruption_level_07
 		agronegocio
-		labour_unions
-		agronegocio
+		international_bankers
+		clergy
 
 		bureau_03
 		defence_01
