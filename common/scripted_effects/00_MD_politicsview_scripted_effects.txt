@@ -2373,6 +2373,7 @@ IP_idea_configuration = {
 
 	IP_idea_construction_update = yes
 	IP_idea_corruption_update = yes
+	calculate_expected_spending = yes
 }
 
 IP_idea_construction_update = {
