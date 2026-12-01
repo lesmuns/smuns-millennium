@@ -729,7 +729,7 @@ capital = 885
 		corruption_level_07
 		farmers
 		labour_unions
-		small_medium_business_owners
+		agronegocio
 
 		bureau_03
 		defence_01

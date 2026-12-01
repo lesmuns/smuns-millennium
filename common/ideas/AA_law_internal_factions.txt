@@ -61,6 +61,7 @@ ideas = {
 			allowed = {
 				NOT = {
 					original_tag = USA
+					original_tag = BRA
 				}
 			}
 			cost = 1500
@@ -441,6 +442,11 @@ ideas = {
 
 			available = {
 				internal_faction_swap_allowed = yes
+				NOT = {
+					OR = {
+						original_tag = BRA
+					}
+				}
 			}
 
 			modifier = {
@@ -751,6 +757,40 @@ ideas = {
 
 			on_remove = {
 				if = { limit = { has_dynamic_modifier = { modifier = the_donju_dynamic_modifier } } remove_dynamic_modifier = { modifier = the_donju_dynamic_modifier } }
+			}
+
+			cancel_if_invalid = no
+		}
+
+		# Brazilian Version of Landowners
+		agronecogio = {
+			cost = 1500
+			allowed = { original_tag = BRA }
+
+			available = {
+				original_tag = BRA
+				always = no
+			}
+
+			modifier = {
+				corruption_cost_factor = 0.30
+				interest_rate_multiplier_modifier = -1
+			}
+
+			on_add = {
+				custom_effect_tooltip = agronecogio_opinion_tt
+
+				hidden_effect = {
+					if_no_longer_has_faction_clear_previous = yes
+					set_variable = { agronecogio_opinion = 60 }
+					set_variable = { agronecogio_opinion_min = { value = 50 add = modifier@if_agronecogio_minimum_opinion clamp = { min = 0 max = 100 } } }
+					initialize_internal_faction_dynamic_modifiers = yes
+					update_mio_catalog_dirty_variable = yes
+				}
+			}
+
+			on_remove = {
+				if = { limit = { has_dynamic_modifier = { modifier = agronecogio_dynamic_modifier } } remove_dynamic_modifier = { modifier = agronecogio_dynamic_modifier } }
 			}
 
 			cancel_if_invalid = no
