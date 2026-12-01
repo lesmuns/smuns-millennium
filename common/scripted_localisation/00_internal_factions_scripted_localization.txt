@@ -247,6 +247,19 @@ defined_text = {
 }
 
 defined_text = {
+	name = agronegocio_opinion_display
+	text = { trigger = { check_variable = { agronegocio_opinion > 50 } }
+		localization_key = positive_agronegocio_tt
+	}
+	text = { trigger = { check_variable = { agronegocio_opinion < 50 } }
+		localization_key = negative_agronegocio_tt
+	}
+	text = {
+		localization_key = neutral_agronegocio_tt
+	}
+}
+
+defined_text = {
 	name = SARF_opinion_display
 	text = { trigger = { check_variable = { saudi_royal_family_opinion > 50 } }
 		localization_key = positive_sarf_tt

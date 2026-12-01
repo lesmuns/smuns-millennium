@@ -166,14 +166,14 @@ decision_category_internal_factions = {
 		}
 	}
 
-	# Fossil Fuel Industry/Oligarchs/Landowners
+	# Fossil Fuel Industry/Oligarchs/Landowners/Agronegocio
 	encourage_additional_resource_production_decision = {
 		icon = GFX_decision_bancru_ask_button
 		visible = {
 			OR = {
 				has_idea = fossil_fuel_industry
 				has_idea = oligarchs
-				has_idea = landowners
+				has_landowners_or_agronegocio = yes
 				has_idea = labour_unions
 			}
 		}
@@ -187,6 +187,7 @@ decision_category_internal_factions = {
 			set_temp_variable = { temp_opinion = 5 }
 			change_labour_unions_opinion = yes
 			change_landowners_opinion = yes
+			change_agronegocio_opinion = yes
 			change_oligarchs_opinion = yes
 			change_fossil_fuel_industry_opinion = yes
 		}
@@ -269,13 +270,13 @@ decision_category_internal_factions = {
 		}
 	}
 
-	# International Bankers/Landowners/Oligarchs
+	# International Bankers/Landowners/Agronegocio/Oligarchs
 	cut_taxes_on_the_rich_decision = {
 		icon = GFX_decisions_tax_down_button
 		visible = {
 			OR = {
 				has_idea = international_bankers
-				has_idea = landowners
+				has_landowners_or_agronegocio = yes
 				has_idea = oligarchs
 			}
 		}
@@ -288,6 +289,7 @@ decision_category_internal_factions = {
 			log = "[GetDateText]: [Root.GetName]: decision cut_taxes_on_the_rich_decision"
 			set_temp_variable = { temp_opinion = 5 }
 			change_landowners_opinion = yes
+			change_agronegocio_opinion = yes
 			change_oligarchs_opinion = yes
 			change_international_bankers_opinion = yes
 		}
@@ -306,8 +308,11 @@ decision_category_internal_factions = {
 						check_variable = { international_bankers_opinion < 50 }
 					}
 					AND = {
-						has_idea = landowners
-						check_variable = { landowners_opinion < 50 }
+						has_landowners_or_agronegocio = yes
+						OR = {
+							AND = { has_idea = landowners check_variable = { landowners_opinion < 50 } }
+							AND = { has_idea = agronegocio check_variable = { agronegocio_opinion < 50 } }
+						}
 					}
 					AND = {
 						has_idea = oligarchs
@@ -507,13 +512,13 @@ decision_category_internal_factions = {
 		}
 	}
 
-	# Communist Cadres/Landowners/Oligarchs
+	# Communist Cadres/Landowners/Agronegocio/Oligarchs
 	sell_political_positions_to_the_highest_bidder = {
 		icon = GFX_decision_bancru_ask_button
 
 		visible = {
 			OR = {
-				has_idea = landowners
+				has_landowners_or_agronegocio = yes
 				has_idea = oligarchs
 				has_idea = communist_cadres
 			}
@@ -539,6 +544,7 @@ decision_category_internal_factions = {
 				set_temp_variable = { temp_opinion = 5 }
 				change_communist_cadres_opinion = yes
 				change_landowners_opinion = yes
+				change_agronegocio_opinion = yes
 				change_oligarchs_opinion = yes
 
 				if = {
@@ -570,6 +576,7 @@ decision_category_internal_factions = {
 				set_temp_variable = { temp_opinion = 5 }
 				change_communist_cadres_opinion = yes
 				change_landowners_opinion = yes
+				change_agronegocio_opinion = yes
 				change_oligarchs_opinion = yes
 			}
 		}

@@ -1747,7 +1747,7 @@ country_event = {
 	trigger = {
 		has_idea = oligarchs
 		OR = {
-			has_idea = landowners
+			has_landowners_or_agronegocio = yes
 			has_idea = farmers
 		}
 	}
@@ -1770,6 +1770,7 @@ country_event = {
 		set_temp_variable = { temp_opinion = 4 }
 		change_oligarchs_opinion = yes
 		change_landowners_opinion = yes
+		change_agronegocio_opinion = yes
 		change_farmers_opinion = yes
 		set_temp_variable = { pop_change = -2 }
 		modify_population_tax_rate_effect = yes
@@ -1787,6 +1788,7 @@ country_event = {
 		set_temp_variable = { temp_opinion = 4 }
 		change_oligarchs_opinion = yes
 		change_landowners_opinion = yes
+		change_agronegocio_opinion = yes
 		change_farmers_opinion = yes
 		set_temp_variable = { corp_change = -2 }
 		modify_corporate_tax_rate_effect = yes
@@ -1803,6 +1805,7 @@ country_event = {
 		set_temp_variable = { temp_opinion = 10 }
 		change_oligarchs_opinion = yes
 		change_landowners_opinion = yes
+		change_agronegocio_opinion = yes
 		change_farmers_opinion = yes
 		set_temp_variable = { pop_change = -2 }
 		modify_population_tax_rate_effect = yes
@@ -2249,6 +2252,7 @@ country_event = {
 		set_temp_variable = { temp_opinion = -10 }
 		change_farmers_opinion = yes
 		change_landowners_opinion = yes
+		change_agronegocio_opinion = yes
 		set_country_flag = { flag = FARM_recently_requested_tax_cuts value = 1 days = 270 }
 		ai_chance = {
 			base = 1
@@ -2393,6 +2397,7 @@ country_event = {
 		set_temp_variable = { temp_opinion = -10 }
 		change_farmers_opinion = yes
 		change_landowners_opinion = yes
+		change_agronegocio_opinion = yes
 
 		set_country_flag = { flag = recent_agricultural_industry_civ_conversion value = 1 days = 180 }
 		ai_chance = {
@@ -2407,7 +2412,7 @@ country_event = {
 		trigger = {
 			OR = {
 				has_idea = farmers
-				has_idea = landowners
+				has_landowners_or_agronegocio = yes
 			}
 		}
 		add_political_power = -75
@@ -2415,6 +2420,7 @@ country_event = {
 		set_temp_variable = { temp_opinion = 5 }
 		change_farmers_opinion = yes
 		change_landowners_opinion = yes
+		change_agronegocio_opinion = yes
 		set_temp_variable = { temp_opinion = -10 }
 		change_industrial_conglomerates_opinion = yes
 		change_chaebols_opinion = yes
@@ -2499,6 +2505,7 @@ country_event = {
 		set_temp_variable = { temp_opinion = -15 }
 		change_farmers_opinion = yes
 		change_landowners_opinion = yes
+		change_agronegocio_opinion = yes
 		set_temp_variable = { temp_opinion = 5 }
 		change_industrial_conglomerates_opinion = yes
 		change_chaebols_opinion = yes
@@ -2619,6 +2626,7 @@ country_event = {
 		set_temp_variable = { temp_opinion = -10 }
 		change_farmers_opinion = yes
 		change_landowners_opinion = yes
+		change_agronegocio_opinion = yes
 
 		set_country_flag = { flag = recent_agricultural_industry_office_conversion value = 1 days = 365 }
 		ai_chance = {
@@ -2633,7 +2641,7 @@ country_event = {
 		trigger = {
 			OR = {
 				has_idea = farmers
-				has_idea = landowners
+				has_landowners_or_agronegocio = yes
 			}
 		}
 		add_political_power = -100
@@ -2641,6 +2649,7 @@ country_event = {
 		set_temp_variable = { temp_opinion = 5 }
 		change_farmers_opinion = yes
 		change_landowners_opinion = yes
+		change_agronegocio_opinion = yes
 		set_temp_variable = { temp_opinion = -10 }
 		change_international_bankers_opinion = yes
 		change_wall_street_opinion = yes
@@ -2749,6 +2758,7 @@ country_event = {
 		set_temp_variable = { temp_opinion = -10 }
 		change_farmers_opinion = yes
 		change_landowners_opinion = yes
+		change_agronegocio_opinion = yes
 
 		set_country_flag = { flag = recent_agricultural_industry_dockyard_conversion value = 1 days = 180 }
 		ai_chance = {
@@ -2763,7 +2773,7 @@ country_event = {
 		trigger = {
 			OR = {
 				has_idea = farmers
-				has_idea = landowners
+				has_landowners_or_agronegocio = yes
 			}
 		}
 		add_political_power = -75
@@ -2771,6 +2781,7 @@ country_event = {
 		set_temp_variable = { temp_opinion = 5 }
 		change_farmers_opinion = yes
 		change_landowners_opinion = yes
+		change_agronegocio_opinion = yes
 		set_temp_variable = { temp_opinion = -10 }
 		change_maritime_industry_opinion = yes
 
@@ -3105,7 +3116,7 @@ country_event = {
 		OR = {
 			has_idea = farmers
 			has_idea = oligarchs
-			has_idea = landowners
+			has_landowners_or_agronegocio = yes
 		}
 		check_variable = { agriculture_percent > 0.02 }
 	}
@@ -3138,6 +3149,7 @@ country_event = {
 		log = "[GetDateText]: [This.GetName]: internal_factions_events.37.a executed"
 		set_temp_variable = { temp_opinion = -10 }
 		change_landowners_opinion = yes
+		change_agronegocio_opinion = yes
 		change_farmers_opinion = yes
 		change_oligarchs_opinion = yes
 
@@ -3154,6 +3166,7 @@ country_event = {
 		log = "[GetDateText]: [This.GetName]: internal_factions_events.37.b executed"
 		set_temp_variable = { temp_opinion = 5 }
 		change_landowners_opinion = yes
+		change_agronegocio_opinion = yes
 		change_farmers_opinion = yes
 		change_oligarchs_opinion = yes
 
@@ -3757,6 +3770,7 @@ country_event = {
 		change_the_ulema_opinion = yes
 		set_temp_variable = { temp_opinion = 5 }
 		change_landowners_opinion = yes
+		change_agronegocio_opinion = yes
 		random_owned_controlled_state = {
 			add_extra_state_shared_building_slots = 2
 		}
@@ -3802,12 +3816,13 @@ country_event = {
 		name = internal_factions_events.44.c
 		log = "[GetDateText]: [This.GetName]: internal_factions_events.44.c executed"
 		trigger = {
-			has_idea = landowners
+			has_landowners_or_agronegocio = yes
 		}
 		set_temp_variable = { temp_opinion = 15 }
 		change_the_ulema_opinion = yes
 		set_temp_variable = { temp_opinion = -10 }
 		change_landowners_opinion = yes
+		change_agronegocio_opinion = yes
 		ai_chance = {
 			base = 1
 			modifier = {
@@ -4392,9 +4407,10 @@ country_event = {
 			change_farmers_opinion = yes
 		}
 		if = {
-			limit = { has_idea = landowners }
+			limit = { has_landowners_or_agronegocio = yes }
 			set_temp_variable = { temp_opinion = -10 }
 			change_landowners_opinion = yes
+			change_agronegocio_opinion = yes
 		}
 		add_timed_idea = { idea = internal_factions_collectivisation_drive days = 365 }
 		ai_chance = { base = 1 }
@@ -4479,9 +4495,10 @@ country_event = {
 		set_temp_variable = { temp_opinion = -10 }
 		change_maritime_industry_opinion = yes
 		if = {
-			limit = { has_idea = landowners }
+			limit = { has_landowners_or_agronegocio = yes }
 			set_temp_variable = { temp_opinion = 5 }
 			change_landowners_opinion = yes
+			change_agronegocio_opinion = yes
 		}
 		ai_chance = { base = 1 }
 	}
@@ -4494,9 +4511,10 @@ country_event = {
 		set_temp_variable = { temp_opinion = 5 }
 		change_maritime_industry_opinion = yes
 		if = {
-			limit = { has_idea = landowners }
+			limit = { has_landowners_or_agronegocio = yes }
 			set_temp_variable = { temp_opinion = 5 }
 			change_landowners_opinion = yes
+			change_agronegocio_opinion = yes
 		}
 		ai_chance = {
 			base = 1

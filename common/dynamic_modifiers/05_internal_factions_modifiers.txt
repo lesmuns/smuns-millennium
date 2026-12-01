@@ -195,10 +195,12 @@ the_donju_dynamic_modifier = {
 
 agronegocio_dynamic_modifier = {
 
-	production_speed_industrial_complex_factor = DONJU_production_speed_industrial_complex_factor
-	stability_factor = DONJU_stability_factor
-	consumer_goods_factor = DONJU_consunmer_goods_factor_var
-	production_speed_infrastructure_factor = DONJU_infrastructure_production_speed_var
+	consumer_goods_factor = AGR_consumer_goods_factor_var
+	production_speed_agriculture_district_factor = AGR_production_speed_agriculture_district_factor_var
+	production_speed_industrial_complex_factor = AGR_production_speed_industrial_complex_factor_var
+	monthly_population = AGR_monthly_population_var
+	corporate_tax_income_multiplier_modifier = AGR_corporate_tax_income_multiplier_modifier_var
+	interest_rate_multiplier_modifier = AGR_interest_rate_multiplier_modifier_var
 }
 
 saudi_royal_family_dynamic_modifier = {

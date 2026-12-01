@@ -727,7 +727,7 @@ capital = 885
 
 		recession
 		corruption_level_07
-		farmers
+		agronegocio
 		labour_unions
 		agronegocio
 

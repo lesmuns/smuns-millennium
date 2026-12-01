@@ -20,6 +20,7 @@ has_economic_internal_faction = {
 			has_idea = wall_street
 			has_idea = chaebols
 			has_idea = the_donju
+			has_idea = agronegocio
 		}
 	}
 }
@@ -700,6 +701,37 @@ hostile_the_donju = {
 non_indifferent_the_donju = {
 	check_variable = { the_donju_opinion > 61 }
 	check_variable = { the_donju_opinion < 39 }
+}
+
+# Agronegocio
+enthusiastic_agronegocio = {
+	check_variable = { agronegocio_opinion > 79 }
+}
+positive_agronegocio = {
+	check_variable = { agronegocio_opinion < 80 }
+	check_variable = { agronegocio_opinion > 59 }
+}
+indifferent_agronegocio = {
+	check_variable = { agronegocio_opinion < 61 }
+	check_variable = { agronegocio_opinion > 39 }
+}
+negative_agronegocio = {
+	check_variable = { agronegocio_opinion < 40 }
+	check_variable = { agronegocio_opinion > 19 }
+}
+hostile_agronegocio = {
+	check_variable = { agronegocio_opinion < 20 }
+}
+non_indifferent_agronegocio = {
+	check_variable = { agronegocio_opinion > 61 }
+	check_variable = { agronegocio_opinion < 39 }
+}
+
+has_landowners_or_agronegocio = {
+	OR = {
+		has_idea = landowners
+		has_idea = agronegocio
+	}
 }
 
 # Per-country locks on reshuffling internal factions. The if-wrapper keeps this silent for every country not listed.

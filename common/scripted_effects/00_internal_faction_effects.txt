@@ -182,6 +182,14 @@ setup_init_factions = {
 		}
 		set_variable = { the_donju_opinion = 50 }
 	}
+	if = {
+		limit = {
+			has_idea = agronegocio
+			NOT = { has_variable = agronegocio_opinion }
+		}
+		set_variable = { agronegocio_opinion = 50 }
+	}
+
 
 	# Set decay floors, matching monthly_tick_internal_factions_opinion
 	if = {
@@ -275,6 +283,10 @@ setup_init_factions = {
 	if = {
 		limit = { has_idea = the_donju }
 		set_variable = { the_donju_opinion_min = { value = 50 add = modifier@if_the_donju_minimum_opinion clamp = { min = 0 max = 100 } } }
+	}
+	if = {
+		limit = { has_idea = agronegocio }
+		set_variable = { agronegocio_opinion_min = { value = 50 add = modifier@if_agronegocio_minimum_opinion clamp = { min = 0 max = 100 } } }
 	}
 
 	initialize_internal_faction_dynamic_modifiers = yes
@@ -370,6 +382,10 @@ display_election_campaign_status = {
 	# Nation Specific Factions
 	if = { limit = { has_idea = the_donju }
 		set_temp_variable = { temp_faction_opinion = the_donju_opinion }
+		calculate_election_funding_from_opinion = yes
+	}
+	if = { limit = { has_idea = agronegocio }
+		set_temp_variable = { temp_faction_opinion = agronegocio_opinion }
 		calculate_election_funding_from_opinion = yes
 	}
 	if = { limit = { has_idea = saudi_royal_family }
@@ -660,6 +676,20 @@ if_no_longer_has_faction_clear_previous = {
 	}
 	if = {
 		limit = {
+			NOT = { has_idea = agronegocio }
+			has_variable = agronegocio_opinion
+		}
+		clear_variable = agronegocio_opinion
+		clear_variable = AGR_consumer_goods_factor_var
+		clear_variable = AGR_production_speed_agriculture_district_factor_var
+		clear_variable = AGR_production_speed_industrial_complex_factor_var
+		clear_variable = AGR_monthly_population_var
+		clear_variable = AGR_corporate_tax_income_multiplier_modifier_var
+		clear_variable = AGR_interest_rate_multiplier_modifier_var
+		if = { limit = { has_dynamic_modifier = { modifier = agronegocio_dynamic_modifier } } remove_dynamic_modifier = { modifier = agronegocio_dynamic_modifier } }
+	}
+	if = {
+		limit = {
 			NOT = { has_idea = saudi_royal_family }
 			has_variable = saudi_royal_family_opinion
 		}
@@ -800,6 +830,10 @@ initialize_internal_faction_dynamic_modifiers = {
 	if = { limit = { has_idea = the_donju }
 		add_dynamic_modifier = { modifier = the_donju_dynamic_modifier }
 		apply_the_donju_dynamic_effect_DYNMOD = yes
+	}
+	if = { limit = { has_idea = agronegocio }
+		add_dynamic_modifier = { modifier = agronegocio_dynamic_modifier }
+		apply_agronegocio_dynamic_effect_DYNMOD = yes
 	}
 	if = { limit = { has_idea = saudi_royal_family }
 		add_dynamic_modifier = { modifier = saudi_royal_family_dynamic_modifier }
@@ -990,6 +1024,15 @@ apply_the_donju_dynamic_effect_DYNMOD = {
 	set_variable = { DONJU_stability_factor = { value = the_donju_opinion subtract = 50 multiply = 0.003 } }
 	set_variable = { DONJU_consunmer_goods_factor_var = { value = the_donju_opinion subtract = 50 multiply = -0.001 } }
 	set_variable = { DONJU_infrastructure_production_speed_var = { value = the_donju_opinion subtract = 50 multiply = 0.003 } }
+}
+
+apply_agronegocio_dynamic_effect_DYNMOD = {
+	set_variable = { AGR_consumer_goods_factor_var = { value = agronegocio_opinion multiply = -0.01 add = 0.5 } }
+	set_variable = { AGR_production_speed_agriculture_district_factor_var = { value = agronegocio_opinion multiply = 0.01 add = 0.2 } }
+	set_variable = { AGR_production_speed_industrial_complex_factor_var = { value = agronegocio_opinion multiply = 0.005 subtract = 0.8 } }
+	set_variable = { AGR_monthly_population_var = { value = agronegocio_opinion multiply = 0.0045 subtract = 0.15 } }
+	set_variable = { AGR_corporate_tax_income_multiplier_modifier_var = { value = agronegocio_opinion multiply = 0.014 subtract = 0.9 } }
+	set_variable = { AGR_interest_rate_multiplier_modifier_var = { value = agronegocio_opinion multiply = -0.0005 add = 0.08 } }
 }
 
 apply_saudi_royal_family_dynamic_effect_DYNMOD = {
@@ -1497,6 +1540,27 @@ change_the_donju_opinion = {
 	}
 }
 
+# Effect: change_agronegocio_opinion
+# Purpose: Changes the Agronegocio faction's opinion within its limits
+# Parameters:
+# - temp_opinion: signed opinion change
+change_agronegocio_opinion = {
+	if = { limit = { has_idea = agronegocio }
+		autocrats_opinion_change = yes
+		set_variable = {
+			agronegocio_opinion = {
+				value = agronegocio_opinion
+				add = temp_opinion_change
+				max = modifier@if_agronegocio_minimum_opinion
+				min = { value = 100 add = modifier@if_agronegocio_maximum_opinion }
+				clamp = { min = 0 max = 100 }
+			}
+		}
+		custom_effect_tooltip = display_agronegocio_opinion
+		apply_agronegocio_dynamic_effect_DYNMOD = yes
+	}
+}
+
 # Effect: change_saudi_royal_family_opinion
 # Purpose: Changes the Saudi Royal Family faction's opinion, within its limits, if the country has it
 # Parameters:
@@ -1659,6 +1723,7 @@ change_all_internal_faction_opinion = {
 	change_the_military_opinion = yes
 	change_intelligence_community_opinion = yes
 	change_the_donju_opinion = yes
+	change_agronegocio_opinion = yes
 	change_saudi_royal_family_opinion = yes
 	change_foreign_jihadis_opinion = yes
 	change_chaebols_opinion = yes
@@ -1758,6 +1823,10 @@ set_to_max_internal_faction_opinions = {
 		set_variable = { the_donju_opinion = 100 }
 		apply_the_donju_dynamic_effect_DYNMOD = yes
 	}
+	if = { limit = { has_idea = agronegocio }
+		set_variable = { agronegocio_opinion = 100 }
+		apply_agronegocio_dynamic_effect_DYNMOD = yes
+	}
 }
 
 # The following command sets all of one's Internal Factions to neutral or 50
@@ -1835,6 +1904,10 @@ reset_all_internal_faction_opinions = {
 	}
 	if = { limit = { has_idea = the_donju }
 		set_variable = { the_donju_opinion = 50 }
+	}
+	if = { limit = { has_idea = agronegocio }
+		set_variable = { agronegocio_opinion = 50 }
+		apply_agronegocio_dynamic_effect_DYNMOD = yes
 	}
 }
 
@@ -2214,6 +2287,22 @@ monthly_tick_internal_factions_opinion = {
 		}
 		apply_the_donju_dynamic_effect_DYNMOD = yes
 	}
+	if = {
+		limit = { has_idea = agronegocio }
+		set_variable = { agronegocio_opinion_min = { value = 50 add = modifier@if_agronegocio_minimum_opinion clamp = { min = 0 max = 100 } } }
+		set_variable = {
+			agronegocio_opinion = {
+				value = agronegocio_opinion
+				subtract = global.monthly_internal_faction_tick_rate
+				max = { value = agronegocio_opinion min = agronegocio_opinion_min }
+				add = modifier@if_agronegocio_monthly_opinion
+				max = modifier@if_agronegocio_minimum_opinion
+				min = { value = 100 add = modifier@if_agronegocio_maximum_opinion }
+				clamp = { min = 0 max = 100 }
+			}
+		}
+		apply_agronegocio_dynamic_effect_DYNMOD = yes
+	}
 }
 
 # Effect: copy_internal_factions_from
@@ -2284,6 +2373,9 @@ copy_internal_factions = {
 		}
 		if = { limit = { has_idea = the_donju }
 			PREV = { add_ideas = the_donju }
+		}
+		if = { limit = { has_idea = agronegocio }
+			PREV = { add_ideas = agronegocio }
 		}
 		if = {
 			limit = {

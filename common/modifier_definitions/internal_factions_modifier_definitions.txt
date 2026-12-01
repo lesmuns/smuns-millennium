@@ -468,3 +468,23 @@ if_the_donju_maximum_opinion = {
 	precision = 2
 	category = country
 }
+
+# Agronegocio
+if_agronegocio_monthly_opinion = {
+	color_type = good
+	value_type = number
+	precision = 2
+	category = country
+}
+if_agronegocio_minimum_opinion = {
+	color_type = good
+	value_type = number
+	precision = 2
+	category = country
+}
+if_agronegocio_maximum_opinion = {
+	color_type = good
+	value_type = number
+	precision = 2
+	category = country
+}
