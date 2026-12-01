@@ -7161,7 +7161,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_OPERATION_CAR_WASH }
 
 		available = {
-			has_stability >= 0.7
+			has_stability > 0.7
 		}
 
 		completion_reward = {
