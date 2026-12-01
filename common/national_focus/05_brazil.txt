@@ -7161,8 +7161,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_OPERATION_CAR_WASH }
 
 		available = {
-			date < 2018.10.01
-			date > 2014.01.01
+			has_stability >= 0.7
 		}
 
 		completion_reward = {
