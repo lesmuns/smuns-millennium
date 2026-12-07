@@ -759,7 +759,6 @@ ideas = {
 		# Brazilian faction
 		agronegocio = {
 			cost = 1500
-			removal_cost = -1
 			picture = small_medium_business_owners
 			allowed = { original_tag = BRA }
 			allowed_civil_war = { always = yes }
@@ -767,6 +766,10 @@ ideas = {
 			available = {
 				original_tag = BRA
 				always = no
+			}
+
+			allowed_to_remove = {
+				always = no 
 			}
 
 			modifier = {
@@ -795,7 +798,6 @@ ideas = {
 		# Brazilian Financial Market
 		financial_market = {
 			cost = 1500
-			removal_cost = -1
 			picture = international_bankers
 			allowed = { original_tag = BRA }
 			allowed_civil_war = { always = yes }
@@ -803,6 +805,10 @@ ideas = {
 			available = {
 				original_tag = BRA
 				internal_faction_swap_allowed = yes
+			}
+			
+			allowed_to_remove = {
+				always = no 
 			}
 
 			modifier = {
